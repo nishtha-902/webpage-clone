@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Solutions - VietNam Techno Solutions</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body class="bg-white text-gray-900 font-sans leading-relaxed">
+
+  <!-- Header / Navbar -->
+  <header class="border-b border-gray-200 fixed top-0 left-0 w-full bg-white z-30">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between h-16">
+      <a href="#" class="flex items-center space-x-3">
+        <div class="w-72 h-24 flex items-center justify-center">
+          <img src="https://www.vishvena.com/assets/images/vishvena-logo.png"/>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex space-x-6 items-center text-gray-700 font-medium select-none" aria-label="Primary navigation">
+        <a href="#" class="hover:text-indigo-600 transition">Home</a>
+        <a href="#" class="hover:text-indigo-600 transition">Services</a>
+        <a href="#" class="hover:text-indigo-600 transition">About</a>
+        <a href="#" class="hover:text-indigo-600 transition">Contact</a>
+        <button class="text-indigo-600 border border-indigo-600 px-3 py-1 rounded-md hover:bg-indigo-50 transition">Sign In</button>
+      </nav>
+
+      <button id="menuToggle" aria-label="Toggle menu" aria-expanded="false" class="md:hidden focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        <svg class="w-6 h-6 text-gray-700" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="bg-white border-t border-gray-200 md:hidden shadow-md px-6 py-4 space-y-4 text-gray-700 font-medium select-none">
+      <a href="#" class="block hover:text-indigo-600 transition">Home</a>
+      <a href="#" class="block hover:text-indigo-600 transition">Services</a>
+      <a href="#" class="block hover:text-indigo-600 transition">About</a>
+      <a href="#" class="block hover:text-indigo-600 transition">Contact</a>
+      <button class="w-full text-indigo-600 border border-indigo-600 px-3 py-2 rounded-md hover:bg-indigo-50 transition">Sign In</button>
+    </div>
+  </header>
+
+  <!-- Main content wrapper -->
+  <main class="pt-20 max-w-7xl mx-auto px-6 md:px-10 space-y-24">
+
+    <!-- Hero Section -->
+    <section aria-label="Hero Section AI Solutions" class="relative flex flex-col items-center justify-center text-center min-h-[300px] md:min-h-[420px] rounded-lg bg-gradient-to-br from-indigo-900 via-indigo-700 to-indigo-500 shadow-lg overflow-hidden">
+      <img
+        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b27f51f4-f59b-48b4-9c7a-a76c0ae6985a.png"
+        alt="Dark, modern futuristic workspace with AI glowing elements on computer screens, purple and blue color tone"
+        class="absolute inset-0 w-full h-full object-cover opacity-20 select-none pointer-events-none"
+        onerror="this.style.display='none'"
+      />
+      <h1 class="relative z-10 text-white text-4xl md:text-6xl tracking-tight drop-shadow-lg select-none">AI Solutions</h1>
+    </section>
+
+    <!-- Introduction with image and stat box -->
+    <section aria-labelledby="intro-heading" class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <!-- Image column -->
+      <figure class="relative w-full rounded-lg overflow-hidden shadow-lg max-w-md mx-auto md:mx-0">
+        <img
+          src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4d7e10ba-10ab-40fb-bf20-2e232fbdf196.png"
+          alt="Top view of a modern wooden desk with a keyboard, tablet showing artificial intelligence data, and tech elements in soft daylight"
+          class="w-full h-auto object-cover"
+          onerror="this.style.display='none'"
+        />
+      </figure>
+
+      <!-- Text + card area -->
+      <div class="flex flex-col space-y-8">
+        <div class="relative bg-gradient-to-r from-white via-indigo-50 to-white p-6 rounded-xl shadow-md border border-indigo-200 max-w-[180px] ml-auto -mt-20 md:-mt-28 z-20 text-center">
+          <h2 class="font-extrabold text-4xl text-indigo-600 select-none">450+</h2>
+          <p class="mt-1 text-xs font-semibold text-indigo-500 tracking-wide uppercase select-none">Satisfied Clients</p>
+        </div>
+        <article aria-label="Why we stand out in AI Solutions" class="prose max-w-xl text-gray-700">
+          <h2 id="intro-heading" class="text-indigo-700 font-bold text-3xl mb-4">We believe what sets us apart are these three factors</h2>
+          <p>
+            At VietNam Techno Solutions, we leverage the power of cutting-edge artificial intelligence combined with years of industry expertise. Our team of innovators and engineers work relentlessly to bring you solutions tailored to your precise business needs, ensuring scalability and efficiency. We believe in the transformation potential of AI driven by ethical standards, transparency, and measurable results.
+          </p>
+          <p>
+            Our client-centric approach means that every solution is crafted with your unique goals and challenges in mind. Whether you're looking for predictive analytics, automation, or advanced decision support, our comprehensive portfolio and deep knowledge serve as the foundation for your strategic advantage.
+          </p>
+          <p>
+            We maintain partnerships with industry leaders and continually evolve our technologies to meet the fast-paced demands of the digital age, reinforcing your business with the strongest tools AI can provide.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section aria-label="Key features and differentiators" class="max-w-7xl mx-auto px-4 md:px-0 space-y-14">
+      <ul role="list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 max-w-5xl mx-auto">
+        <li class="flex items-start space-x-4">
+          <div class="flex-shrink-0 h-10 w-10 rounded-full bg-indigo-600 flex items-center justify-center text-white select-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-indigo-700 select-text">Patent Driven Agreements</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mt-1">We help shape innovative AI technology agreements based on patented methods and ensuring your intellectual property rights.</p>
+          </div>
+        </li>
+        <li class="flex items-start space-x-4">
+          <div class="flex-shrink-0 h-10 w-10 rounded-full bg-indigo-600 flex items-center justify-center text-white select-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-indigo-700 select-text">Cutting Edge Technologies</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mt-1">We innovate by leveraging the latest advancements in AI, machine learning, and cloud infrastructure to deliver top-tier solutions.</p>
+          </div>
+        </li>
+        <li class="flex items-start space-x-4">
+          <div class="flex-shrink-0 h-10 w-10 rounded-full bg-indigo-600 flex items-center justify-center text-white select-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 20h9" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4h9" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-indigo-700 select-text">Hardware and Software Integration</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mt-1">We bridge AI software with custom hardware setups guaranteeing efficient and reliable system deployments for your business.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Focus Areas Section -->
+    <section aria-label="Focus Areas on AI Solutions" class="max-w-7xl mx-auto text-center space-y-10">
+      <h2 class="font-bold text-3xl text-indigo-700 select-none">
+        Focus Areas on AI Solutions
+      </h2>
+      <p class="max-w-3xl mx-auto text-gray-700 leading-relaxed">
+        We focus on helping clients accelerate strategic outcomes with the best AI solutions that include:
+      </p>
+
+      <div class="space-y-8 max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+
+        <!-- Example focus area item -->
+        <div class="flex flex-col max-w-md mx-auto bg-white rounded-xl shadow-lg p-6 space-y-6 border border-indigo-100">
+          <div class="flex items-center space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-indigo-600 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 6h10M11 12h5M9 18h6M3 6h2m12 0h2M3 12h2m0 6h2m12-6h2M3 18h2" />
+            </svg>
+            <h3 class="text-xl font-semibold text-indigo-700 select-text">Analytics</h3>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Our analytics solutions help make sense of complex datasets to unlock actionable insights, empowering your data-driven decision-making processes.
+          </p>
+        </div>
+
+        <div class="flex flex-col max-w-md mx-auto bg-white rounded-xl shadow-lg p-6 space-y-6 border border-indigo-100">
+          <div class="flex items-center space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-indigo-600 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.75" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 12l4-4 4 4M8 16h8" />
+            </svg>
+            <h3 class="text-xl font-semibold text-indigo-700 select-text">Personalized AI</h3>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            We design customized AI models for your specific business challenges, providing personalized predictions and recommendations that deliver real value.
+          </p>
+        </div>
+
+        <div class="flex flex-col max-w-md mx-auto bg-white rounded-xl shadow-lg p-6 space-y-6 border border-indigo-100">
+          <div class="flex items-center space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-indigo-600 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" stroke="currentColor" stroke-width="1.75" rx="2" ry="2" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h8M12 8v8" />
+            </svg>
+            <h3 class="text-xl font-semibold text-indigo-700 select-text">NLP</h3>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Advance your communication tools and data extraction through Natural Language Processing that understands and generates human language effectively.
+          </p>
+        </div>
+
+        <div class="flex flex-col max-w-md mx-auto bg-white rounded-xl shadow-lg p-6 space-y-6 border border-indigo-100">
+          <div class="flex items-center space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-indigo-600 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2" />
+            </svg>
+            <h3 class="text-xl font-semibold text-indigo-700 select-text">Computer Vision</h3>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Extract and interpret visual information from images & videos to automate processes and enhance visual decision-making capabilities.
+          </p>
+        </div>
+
+        <div class="flex flex-col max-w-md mx-auto bg-white rounded-xl shadow-lg p-6 space-y-6 border border-indigo-100">
+          <div class="flex items-center space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-indigo-600 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M13 5v6h6" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 18h8v-6h-8z" />
+            </svg>
+            <h3 class="text-xl font-semibold text-indigo-700 select-text">Automation</h3>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Streamline your operations by automating routine tasks and complex workflows with intelligent AI-driven automation systems.
+          </p>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Predictive Analytics Section -->
+    <section aria-label="Predictive Analytics description" class="max-w-5xl mx-auto my-20 p-8 bg-gradient-to-r from-indigo-50 to-indigo-100 rounded-xl shadow-md">
+      <div class="flex flex-col md:flex-row items-center space-y-8 md:space-y-0 md:space-x-12">
+        <div class="flex-shrink-0 w-full md:w-1/2 text-indigo-700 select-text">
+          <h2 class="text-3xl font-bold mb-4">Predictive Analytics</h2>
+          <p class="text-gray-700 leading-relaxed">
+            Predictive analytics enables businesses to turn their historical data into future insights. Our AI models forecast trends, detect anomalies, and identify opportunities, helping your team make confident, proactive decisions. By integrating predictive analytics, you can understand customer behavior, optimize operations, and enhance strategic planning with precision and clarity.
+          </p>
+        </div>
+        <div class="w-full md:w-1/2">
+          <img
+            src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fb56d56a-ab72-4b92-9a41-81b4dba70da9.png"
+            alt="Data analytics graph with rising trend lines and AI predictive overlays in modern clean style"
+            class="rounded-lg shadow-lg w-full object-cover"
+            onerror="this.style.display='none'"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Service Offerings Section -->
+    <section aria-label="Full services offered" class="bg-indigo-900 text-white py-20 px-6 rounded-xl shadow-lg max-w-7xl mx-auto">
+      <div class="max-w-4xl mx-auto space-y-10">
+        <h2 class="text-4xl font-extrabold text-center select-none text-indigo-200">The full service we are offering is specifically designed to meet your business needs.</h2>
+        <ul role="list" class="space-y-8 text-indigo-100 max-w-3xl mx-auto text-lg leading-relaxed">
+          <li class="flex items-start space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-indigo-400 mt-1" fill="none" stroke="currentColor" stroke-width="2.25" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 8a6 6 0 11-12 0 6 6 0 0112 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 16h8m-4-4v8m-4 0H6" />
+            </svg>
+            <span>
+              <strong>Digital transformation:</strong> Modernizing your business processes and systems for efficiency and agility with AI-powered strategies.
+            </span>
+          </li>
+          <li class="flex items-start space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-indigo-400 mt-1" fill="none" stroke="currentColor" stroke-width="2.25" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M13 5v6h6" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 18h8v-6h-8z" />
+            </svg>
+            <span>
+              <strong>AI solutions:</strong> Custom AI development tailored to your products and services to unlock competitive advantages.
+            </span>
+          </li>
+          <li class="flex items-start space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-indigo-400 mt-1" fill="none" stroke="currentColor" stroke-width="2.25" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4l16 16M20 4L4 20" />
+            </svg>
+            <span>
+              <strong>Software development:</strong> End-to-end development, testing, and deployment of AI embedded software systems.
+            </span>
+          </li>
+          <li class="flex items-start space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-indigo-400 mt-1" fill="none" stroke="currentColor" stroke-width="2.25" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 16V4h10v4m-7 8h6m-6-6h6M7 20h10" />
+            </svg>
+            <span>
+              <strong>Cloud and infrastructure:</strong> Scalable cloud-based AI environments and stable architecture for your solutions.
+            </span>
+          </li>
+          <li class="flex items-start space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-indigo-400 mt-1" fill="none" stroke="currentColor" stroke-width="2.25" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M12 10v8" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 14h12" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 18h6" />
+            </svg>
+            <span>
+              <strong>Product development:</strong> Agile and iterative product engineering powered with AI feature integration.
+            </span>
+          </li>
+          <li class="flex items-start space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-indigo-400 mt-1" fill="none" stroke="currentColor" stroke-width="2.25" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2" />
+            </svg>
+            <span>
+              <strong>Support & solutions:</strong> Reliable AI system support, integrations, and continuous enhancements for long-term success.
+            </span>
+          </li>
+          <li class="flex items-start space-x-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-indigo-400 mt-1" fill="none" stroke="currentColor" stroke-width="2.25" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            <span>
+              <strong>AI solutions:</strong> Tailored AI models and systems designed to accelerate your business capabilities and outcomes.
+            </span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Recent Projects Section -->
+    <section aria-label="Recent projects portfolio" class="max-w-7xl mx-auto px-6 md:px-0 space-y-14 py-20">
+      <h2 class="text-center text-3xl md:text-4xl font-extrabold text-gray-900 select-none max-w-4xl mx-auto mb-8">Check out some of our awesome projects with creative ideas and great design.</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+        <article class="rounded-lg shadow-lg overflow-hidden border border-gray-100 bg-white hover:shadow-indigo-300/50 transition cursor-pointer">
+          <img 
+            src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b9e05476-d49f-4f90-a958-ba5afa27d096.png" 
+            alt="Modern home interior setup with various smart devices including smart speaker, thermostat, and lights, bright natural lighting" 
+            class="w-full object-cover h-48"
+            onerror="this.style.display='none'"
+          />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg text-indigo-700 mb-2">The Top IoT Devices You Need in Your Home</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-3">Explore the latest and most effective Internet of Things devices that make your home smarter, safer, and more energy efficient.</p>
+            <button class="text-indigo-600 font-bold hover:underline focus:outline-none">Read More</button>
+          </div>
+        </article>
+
+        <article class="rounded-lg shadow-lg overflow-hidden border border-gray-100 bg-white hover:shadow-indigo-300/50 transition cursor-pointer">
+          <img 
+            src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2e712c2c-084e-49e4-8466-364eb2c0dc8f.png" 
+            alt="High-tech automated factory floor with robots and computer systems, clean and futuristic industrial environment" 
+            class="w-full object-cover h-48"
+            onerror="this.style.display='none'"
+          />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg text-indigo-700 mb-2">AI Robotics Streamlining Production</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-3">Discover how AI and robotics are revolutionizing factory automation, boosting efficiency and safety.</p>
+            <button class="text-indigo-600 font-bold hover:underline focus:outline-none">Read More</button>
+          </div>
+        </article>
+
+        <article class="rounded-lg shadow-lg overflow-hidden border border-gray-100 bg-white hover:shadow-indigo-300/50 transition cursor-pointer">
+          <img 
+            src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a4193aa0-1a98-47cd-83ae-dee2dce1f487.png" 
+            alt="Software developer working on laptop coding AI cloud platform with lines of code and dark interface" 
+            class="w-full object-cover h-48"
+            onerror="this.style.display='none'"
+          />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg text-indigo-700 mb-2">AI Cloud Platform Development</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-3">Building scalable and secure cloud-based AI platforms designed for enterprise applications and real-time analytics.</p>
+            <button class="text-indigo-600 font-bold hover:underline focus:outline-none">Read More</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-indigo-900 text-indigo-300 py-14 px-6 md:px-10 select-none">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div>
+          <h4 class="text-lg font-semibold mb-4 text-indigo-100">Quick Links</h4>
+          <ul class="space-y-3 text-indigo-300 text-sm">
+            <li><a href="#" class="hover:text-indigo-100 transition">Home</a></li>
+            <li><a href="#" class="hover:text-indigo-100 transition">Services</a></li>
+            <li><a href="#" class="hover:text-indigo-100 transition">Projects</a></li>
+            <li><a href="#" class="hover:text-indigo-100 transition">About</a></li>
+            <li><a href="#" class="hover:text-indigo-100 transition">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4 text-indigo-100">Contact Us</h4>
+          <address class="not-italic text-indigo-300 text-sm space-y-1">
+            <p>VietNam Techno Solutions</p>
+            <p>123 AI Innovation Road</p>
+            <p>Hanoi, Vietnam</p>
+            <p>Email: info@vietnamtechnosolutions.com</p>
+            <p>Phone: +84 24 1234 5678</p>
+          </address>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4 text-indigo-100">Newsletter</h4>
+          <form id="newsletterForm" class="flex flex-col space-y-3 max-w-sm">
+            <label for="email" class="sr-only">Email Address</label>
+            <input id="email" type="email" required placeholder="Your email address" class="w-full rounded-md px-4 py-2 text-indigo-900 border border-indigo-300 focus:ring-2 focus:ring-indigo-400 focus:outline-none" />
+            <button type="submit" class="bg-indigo-600 text-white rounded-md py-2 font-semibold hover:bg-indigo-700 transition focus:ring-4 focus:ring-indigo-500 focus:outline-none">Subscribe</button>
+            <p class="text-xs text-indigo-400">Get the latest AI news and updates from us.</p>
+          </form>
+          <p id="newsletterMessage" class="hidden mt-2 text-sm"></p>
+        </div>
+      </div>
+      <div class="mt-14 text-center text-indigo-400 text-xs">© 2024 VietNam Techno Solutions. All rights reserved.</div>
+    </footer>
+
+  </main>
+
+
+
+</body>
+</html>
+

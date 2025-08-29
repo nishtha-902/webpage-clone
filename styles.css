@@ -1,0 +1,26 @@
+
+    /* Custom scrollbar for better UX if needed */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background-color: #4f46e5; /* Indigo-600 */
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #e0e7ff; /* Indigo-100 */
+    }
+    /* Smooth toggling of mobile menu */
+    #mobileMenu.open {
+      max-height: 100vh;
+      opacity: 1;
+      pointer-events: auto;
+      transition: max-height 0.3s ease, opacity 0.3s ease;
+    }
+    #mobileMenu {
+      max-height: 0;
+      opacity: 0;
+      pointer-events: none;
+      overflow: hidden;
+      transition: max-height 0.3s ease, opacity 0.3s ease;
+    }
